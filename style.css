@@ -976,3 +976,11 @@ svg.i .k { fill: var(--c-bg); }
 .set-go .t small { display: block; margin-top: 3px; font-size: 12.5px; color: var(--c-text-3); }
 .set-go svg { flex: none; width: 20px; height: 20px; color: var(--c-text-3); }
 .set-go:hover { border-color: var(--c-line-2); }
+/* 11/12 (idea 187): «Notify me on launch» in the header is 33 px longer than «Reserve one free». The face in the header
+   (D7) makes the room down to 360 px (95 px wide there, 128 from 393 px up); on the narrowest phones (under 360 px) the
+   button reads «Notify me» (its aria-label keeps the whole words) and the face is as before. */
+.hdr-face { width: clamp(88px, calc(100vw - 265px), 128px); }
+@media (max-width: 359px) {
+  .top .cta-mini .ks-more { display: none; }
+  .hdr-face { width: clamp(88px, calc(100vw - 226px), 128px); }
+}
